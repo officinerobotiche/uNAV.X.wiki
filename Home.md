@@ -16,6 +16,7 @@ inside the unav beats an "home made" kernel that control all peripherals and wit
 
 #Team
 This project is open source and open hardware, but the main team is composed by:
+
 Team | Role
 -----|------
 [Raffaello Bonghi](http://rnext.it/raffaello-bonghi/) | develop firmware, develop ros library, documentation
