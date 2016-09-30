@@ -1,5 +1,18 @@
-##Essentials
+# Essentials
 * [dsPIC33FJ128MC804 Datasheet and Informations](http://www.microchip.com/wwwproducts/Devices.aspx?product=dsPIC33FJ128MC804)
 * [Official Website of uNav board](http://unav.officinerobotiche.it)
 * [MPLAB® X IDE](http://www.microchip.com/mplabx/)
 * [MPLAB® XC16 Compiler](http://www.microchip.com/mplabxc/)
+
+## Develop working
+To start with uNAV.X you should go on your terminal and write
+```bash
+mkdir uNAV
+cd uNAV
+git clone https://github.com/officinerobotiche/or_bus_c.X.git
+git clone https://github.com/officinerobotiche/or_common_c.X.git
+git clone https://github.com/officinerobotiche/or_kernel_c.X.git
+git clone https://github.com/officinerobotiche/uNAV.X.git
+cd uNAV.X
+git checkout develop
+```
