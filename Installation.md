@@ -16,3 +16,8 @@ git clone https://github.com/officinerobotiche/uNAV.X.git
 cd uNAV.X
 git checkout develop
 ```
+
+## Software - DISCONTINUED
+- [PID Tuning](https://github.com/officinerobotiche/uNav_PID_Tuner)
+- [Robot Param Calculator](https://github.com/officinerobotiche/RobotParamCalculator)
+- [Simple µNav Console](https://github.com/officinerobotiche/simple_unav_console)
