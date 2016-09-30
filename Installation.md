@@ -17,7 +17,12 @@ cd uNAV.X
 git checkout develop
 ```
 
-## Software - DISCONTINUED
+## DISCONTINUED Software
 - [PID Tuning](https://github.com/officinerobotiche/uNav_PID_Tuner)
 - [Robot Param Calculator](https://github.com/officinerobotiche/RobotParamCalculator)
 - [Simple µNav Console](https://github.com/officinerobotiche/simple_unav_console)
+
+## DISCONTINUED Communication libraries
+- [C++](https://github.com/officinerobotiche/orblibcpp)
+- [Java](https://github.com/officinerobotiche/orblibjar)
+- [ROS (Robotic Operative System)](https://github.com/officinerobotiche/ros_serial_bridge)
